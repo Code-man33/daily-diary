@@ -1,11 +1,4 @@
 
-
-
-
-
-
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -15,324 +8,552 @@
 
 <style>
 * {
-margin: 0;
-padding: 0;
-box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-font-family: Arial, sans-serif;
-background: #f4f6fa;
-color: #333;
-padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #333;
+    padding: 30px 15px;
 }
 
 .container {
-max-width: 950px;
-margin: auto;
+    max-width: 950px;
+    margin: auto;
 }
 
 header {
-background: #243b55;
-color: white;
-padding: 30px;
-border-radius: 12px;
-text-align: center;
-margin-bottom: 25px;
+    background: #243b55;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 25px;
 }
 
-header h1 {
-margin-bottom: 10px;
-}
+header h1 { margin-bottom: 10px; }
 
 header p {
-color: #dce6f1;
-line-height: 1.7;
+    color: #dce6f1;
+    line-height: 1.7;
 }
 
-.details {
-background: white;
-padding: 20px;
-border-radius: 10px;
-margin-bottom: 25px;
-line-height: 2;
-box-shadow: 0 2px 8px #0000000d;
+.details, .week {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px #0000000d;
 }
 
-.week {
-background: white;
-padding: 22px;
-border-radius: 10px;
-margin-bottom: 25px;
-box-shadow: 0 2px 8px #0000000d;
-}
+.details { line-height: 2; }
 
 .week h2 {
-color: #243b55;
-border-bottom: 2px solid #e5eaf0;
-padding-bottom: 12px;
-margin-bottom: 18px;
+    color: #243b55;
+    border-bottom: 2px solid #e5eaf0;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
 }
 
 .day {
-border-left: 4px solid #3498db;
-padding: 12px 16px;
-margin-bottom: 15px;
-background: #f8fafc;
-border-radius: 5px;
+    border-left: 4px solid #3498db;
+    padding: 14px 16px;
+    margin-bottom: 15px;
+    background: #f8fafc;
+    border-radius: 5px;
 }
 
 .day h3 {
-color: #2874a6;
-margin-bottom: 8px;
-font-size: 16px;
+    color: #2874a6;
+    margin-bottom: 9px;
+    font-size: 16px;
 }
 
 .day p {
-line-height: 1.6;
-font-size: 14px;
+    line-height: 1.8;
+    font-size: 14px;
+    text-align: justify;
 }
 
 .learning {
-background: #eaf4fc;
-padding: 20px;
-border-radius: 10px;
-margin-bottom: 25px;
+    background: #eaf4fc;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 25px;
 }
 
 .learning h2 {
-color: #243b55;
-margin-bottom: 12px;
+    color: #243b55;
+    margin-bottom: 12px;
 }
 
 .learning li {
-margin: 8px 0 8px 20px;
-line-height: 1.5;
+    margin: 9px 0 9px 20px;
+    line-height: 1.6;
 }
 
 footer {
-text-align: center;
-color: #777;
-padding: 20px;
+    text-align: center;
+    color: #777;
+    padding: 20px;
+    line-height: 1.8;
 }
 
 @media print {
-body {
-background: white;
-padding: 0;
-}
+    body {
+        background: white;
+        padding: 0;
+    }
 
-.week, .details, header, .learning {
-box-shadow: none;
-break-inside: avoid;
-}
+    .week, .details, header, .learning {
+        box-shadow: none;
+    }
+
+    .day {
+        break-inside: avoid;
+    }
 }
 </style>
 </head>
 
 <body>
-
 <div class="container">
 
 <header>
-<h1>INTERNSHIP DAILY DIARY</h1>
-<p>Project: Laboratory Management System</p>
-<p>Technology: MERN Stack & Electron.js</p>
-<p>Internship Duration: 4 Weeks</p>
+    <h1>INTERNSHIP DAILY DIARY</h1>
+    <p>Project: Laboratory Management System</p>
+    <p>Technology: MERN Stack & Electron.js</p>
+    <p>Internship Duration: 4 Weeks</p>
 </header>
 
 <section class="details">
-<h3>Internship Details</h3>
-<p><b>Student Name:</b> Kanwarpreet Singh</p>
-<p><b>CRN:</b> 2315260</p>
-<p><b>URN:</b> 2339608</p>
-<p><b>Internship Domain:</b> Full Stack Development</p>
-<p><b>Project Title:</b> Laboratory Management System</p>
-<p><b>Duration:</b> 4 Weeks</p>
+    <h3>Internship Details</h3>
+    <p><b>Student Name:</b> Kanwarpreet Singh</p>
+    <p><b>CRN:</b> 2315260</p>
+    <p><b>URN:</b> 2339608</p>
+    <p><b>Internship Domain:</b> Full Stack Development</p>
+    <p><b>Project Title:</b> Laboratory Management System</p>
+    <p><b>Duration:</b> 4 Weeks</p>
 </section>
 
 <!-- WEEK 1 -->
+
 <section class="week">
 <h2>Week 1 - Introduction and Project Planning</h2>
 
 <div class="day">
 <h3>Day 1 - Introduction to Internship</h3>
-<p>Introduced to the organization, development team and internship objectives. Learned about the Laboratory Management System and its purpose.</p>
+<p>
+On the first day of my internship, I was introduced to the organization,
+its working environment, development team and internship objectives.
+I learned about the importance of software development in solving
+real-world business problems. The main project assigned to me was
+the development of a Laboratory Management System. I was introduced
+to the basic purpose of the system and how it can help laboratories
+manage patient information, laboratory tests and reports efficiently.
+I also discussed the project requirements and expected outcomes
+with the supervisor. This introductory session helped me understand
+the project scope, development workflow and responsibilities during
+the internship.
+</p>
 </div>
 
 <div class="day">
 <h3>Day 2 - Understanding Project Requirements</h3>
-<p>Studied the requirements of the Laboratory Management System. Identified important modules such as patient management, test management, reports and user management.</p>
+<p>
+On the second day, I focused on understanding the functional
+requirements of the Laboratory Management System. I studied how
+a laboratory handles patient registration, test bookings, test
+information, billing and report generation. I identified the major
+modules required for the project, including patient management,
+test management, report management and user management. I also
+understood how these modules would interact with one another.
+The importance of maintaining accurate records and providing
+organized information was discussed. I prepared a basic list of
+features that needed to be implemented. This activity helped me
+understand the project requirements before starting actual development.
+</p>
 </div>
 
 <div class="day">
 <h3>Day 3 - Technology Overview</h3>
-<p>Learned about the MERN Stack, including MongoDB, Express.js, React.js and Node.js. Also explored Electron.js and its use in desktop application development.</p>
+<p>
+On the third day, I explored the technologies selected for developing
+the Laboratory Management System. I learned about the MERN Stack,
+which consists of MongoDB, Express.js, React.js and Node.js. I
+understood the role of each technology in full-stack application
+development. MongoDB is used for storing application data, Express.js
+and Node.js handle backend operations, while React.js is responsible
+for developing the user interface. I was also introduced to Electron.js,
+which allows web technologies to be used for building desktop
+applications. This session helped me understand the overall
+architecture and technology requirements of the project.
+</p>
 </div>
 
 <div class="day">
 <h3>Day 4 - Development Environment Setup</h3>
-<p>Installed and configured Node.js, npm, Visual Studio Code and other required development tools. Created the initial project structure.</p>
+<p>
+On the fourth day, I worked on setting up the development environment
+required for the project. I explored Visual Studio Code as the main
+code editor and configured Node.js and npm for managing JavaScript
+packages and dependencies. I learned how to use the terminal for
+executing commands and managing project files. I also explored
+the installation and configuration of the required libraries.
+After preparing the development environment, I created the initial
+project folder structure and organized the frontend and backend
+requirements. This activity helped me understand project setup,
+dependency management and the importance of maintaining an
+organized development environment.
+</p>
 </div>
 
 <div class="day">
-<h3>Day 5 - Frontend Basics</h3>
-<p>Worked on React.js fundamentals, components, JSX, props and state. Practiced creating reusable UI components for the application.</p>
+<h3>Day 5 - Introduction to React.js</h3>
+<p>
+On the fifth day, I focused on learning the basic concepts of
+React.js. I studied components, JSX, props and state, which are
+important concepts used in developing interactive user interfaces.
+I learned how large interfaces can be divided into smaller reusable
+components to make development easier and more organized.
+I also practiced creating simple React components and displaying
+information dynamically. The concept of managing component data
+using state was explored through practical examples. I understood
+how React helps developers build responsive and maintainable
+frontend applications. These concepts provided the foundation
+for developing the frontend of the Laboratory Management System.
+</p>
 </div>
 
 <div class="day">
 <h3>Day 6 - UI Design Planning</h3>
-<p>Planned the user interface of the Laboratory Management System. Designed the basic layout for the dashboard, navigation bar and sidebar.</p>
+<p>
+On the sixth day, I concentrated on planning the user interface
+of the Laboratory Management System. I considered how laboratory
+staff would interact with different sections of the application.
+I planned the basic dashboard layout, sidebar navigation, header
+and content areas. I also considered the placement of forms, tables
+and other interface elements required for managing laboratory
+records. Special attention was given to making the interface
+simple, organized and easy to understand. I learned that a good
+user interface should reduce complexity and help users complete
+their tasks efficiently. This planning activity provided a clear
+direction for the frontend development process.
+</p>
 </div>
 
 <div class="day">
-<h3>Day 7 - Weekly Review</h3>
-<p>Reviewed the concepts learned during the first week. Finalized the basic project structure and discussed the upcoming development tasks.</p>
+<h3>Day 7 - Weekly Review and Project Planning</h3>
+<p>
+On the seventh day, I reviewed the topics and activities completed
+during the first week of my internship. I revised the concepts
+of the MERN Stack, React.js and Electron.js. I also reviewed the
+project requirements and the proposed modules of the Laboratory
+Management System. I discussed the initial project structure and
+development approach with the supervisor. Any doubts related
+to the technologies and project functionality were clarified.
+I organized the tasks that needed to be completed in the upcoming
+week, with more focus on frontend development. This review helped
+me evaluate my learning progress and prepare for the practical
+implementation phase of the project.
+</p>
 </div>
 </section>
 
 <!-- WEEK 2 -->
+
 <section class="week">
 <h2>Week 2 - Frontend Development</h2>
 
 <div class="day">
 <h3>Day 8 - Dashboard Development</h3>
-<p>Started developing the main dashboard using React.js. Created the basic dashboard layout and navigation structure.</p>
+<p>
+On the eighth day, I started the practical frontend development
+of the Laboratory Management System using React.js. I began by
+creating the main dashboard structure, which acts as the central
+interface of the application. I worked on arranging different
+sections and creating a navigation layout for accessing the
+available modules. I focused on maintaining a consistent design
+and proper spacing between interface elements. I also explored
+how React components can be combined to create a complete page.
+The dashboard was planned to provide an overview of the application
+and make navigation easier for laboratory staff. This activity
+helped me apply my React.js knowledge in a practical project.
+</p>
 </div>
 
 <div class="day">
-<h3>Day 9 - Patient Management UI</h3>
-<p>Developed the patient management interface. Created forms for entering patient details such as name, age, gender and contact information.</p>
+<h3>Day 9 - Patient Management Interface</h3>
+<p>
+On the ninth day, I worked on developing the patient management
+interface. This module is important because patient information
+is required for maintaining laboratory records and associating
+test results with the correct individuals. I designed forms for
+entering details such as patient name, age, gender and contact
+information. I also worked on arranging the input fields in a
+clear and user-friendly manner. I explored React form handling
+and how input values can be managed using component state.
+I considered basic validation to reduce incorrect or incomplete
+data entry. This task improved my understanding of form development
+and data collection in React applications.
+</p>
 </div>
 
 <div class="day">
-<h3>Day 10 - Test Management UI</h3>
-<p>Designed the test management module to display laboratory tests, test names, prices and other relevant details.</p>
+<h3>Day 10 - Test Management Interface</h3>
+<p>
+On the tenth day, I focused on designing the test management
+module of the Laboratory Management System. The purpose of this
+module is to organize the different laboratory tests available
+in the system. I worked on designing an interface to display
+test names, test details, prices and other relevant information.
+I explored how information can be arranged in tables for better
+readability and accessibility. I also considered how users
+could interact with test-related records through the interface.
+The module was designed to maintain a consistent appearance
+with the dashboard and patient management sections. This activity
+helped me understand how different frontend modules can be
+developed as part of one complete application.
+</p>
 </div>
 
 <div class="day">
-<h3>Day 11 - Data Tables and Forms</h3>
-<p>Created reusable tables and input forms. Implemented basic form handling and validation in React.js.</p>
+<h3>Day 11 - Data Tables and Form Handling</h3>
+<p>
+On the eleventh day, I worked on creating reusable data tables
+and input forms for the application. I learned how structured
+tables make it easier to display and organize information such
+as patient records and laboratory test details. I practiced
+using React components to create reusable interface elements.
+I also worked on handling form input values and understanding
+how information is collected from users. Basic validation
+techniques were explored to help prevent missing or incorrect
+information. I focused on improving the layout and consistency
+of the forms and tables. This task improved my understanding
+of component reusability, data presentation and frontend
+development practices.
+</p>
 </div>
 
 <div class="day">
-<h3>Day 12 - Report Management UI</h3>
-<p>Worked on the laboratory report management interface. Designed layouts for displaying patient test results and report details.</p>
+<h3>Day 12 - Report Management Interface</h3>
+<p>
+On the twelfth day, I worked on the report management section
+of the Laboratory Management System. I studied the importance
+of laboratory reports and how test results need to be organized
+and presented clearly. I designed the basic interface for
+displaying patient details, test information and report-related
+data. I focused on creating a structured layout that would
+make information easy to read and understand. I also explored
+how different React components could be used to organize
+report information. The interface was planned to maintain
+consistency with the other modules of the application. This
+activity helped me understand the role of report management
+in laboratory software.
+</p>
 </div>
 
 <div class="day">
-<h3>Day 13 - Frontend Improvements</h3>
-<p>Improved the overall UI design, styling, spacing and responsiveness. Fixed minor frontend issues.</p>
+<h3>Day 13 - Frontend Improvements and Styling</h3>
+<p>
+On the thirteenth day, I focused on improving the appearance
+and usability of the frontend application. I reviewed the
+previously developed dashboard, patient management, test
+management and report management interfaces. I worked on
+adjusting spacing, alignment, typography, colors and component
+layouts. I also explored responsive design techniques to make
+the interface more adaptable to different screen sizes.
+I identified minor visual inconsistencies and made improvements
+to create a more uniform design. I learned that frontend
+development requires continuous testing and refinement to
+provide a better user experience. This activity helped improve
+my CSS skills and understanding of interface design.
+</p>
 </div>
 
 <div class="day">
-<h3>Day 14 - Frontend Review</h3>
-<p>Reviewed the developed frontend modules and made necessary changes based on feedback from the project supervisor.</p>
+<h3>Day 14 - Frontend Review and Testing</h3>
+<p>
+On the fourteenth day, I reviewed the frontend modules developed
+during the second week. I checked the dashboard layout, navigation,
+patient forms, test management tables and report interface.
+I tested different user interactions and examined whether
+the components were displaying information correctly. I also
+reviewed the overall design consistency and identified areas
+that required further improvement. Feedback and suggestions
+from the supervisor were considered while reviewing the
+application. I made necessary adjustments to the interface
+and organized the frontend components for further integration.
+This activity helped me understand the importance of reviewing
+and testing frontend functionality before connecting it with
+the backend.
+</p>
 </div>
 </section>
 
 <!-- WEEK 3 -->
+
 <section class="week">
 <h2>Week 3 - Backend and Database Development</h2>
 
 <div class="day">
-<h3>Day 15 - Node.js and Express.js</h3>
-<p>Learned how to create backend services using Node.js and Express.js. Set up the backend server for the application.</p>
+<h3>Day 15 - Introduction to Node.js and Express.js</h3>
+<p>
+On the fifteenth day, I started learning about backend development
+using Node.js and Express.js. I understood that the backend
+is responsible for processing application requests, managing
+business logic and communicating with the database. I explored
+how Node.js allows JavaScript to run on the server side.
+I also learned about Express.js and how it simplifies the
+creation of backend routes and APIs. I studied the basic
+structure of an Express application and explored how requests
+and responses are handled. I also worked on setting up the
+initial backend server structure. This session helped me
+understand the server-side architecture required for the
+Laboratory Management System.
+</p>
 </div>
 
 <div class="day">
 <h3>Day 16 - MongoDB Database Setup</h3>
-<p>Learned MongoDB fundamentals and connected the backend application to the MongoDB database using Mongoose.</p>
+<p>
+On the sixteenth day, I focused on MongoDB, which is used
+for storing application data. I learned about the basic
+concepts of databases, collections and documents. I explored
+how MongoDB stores information in a flexible document-oriented
+format. I also studied the role of Mongoose in connecting
+Node.js applications with MongoDB and managing database
+models. I worked on understanding the database connection
+process and the configuration required in the backend.
+The importance of maintaining properly organized and reliable
+data was also discussed. This activity helped me understand
+how the Laboratory Management System could store and retrieve
+patient details, test information and other records.
+</p>
 </div>
 
 <div class="day">
 <h3>Day 17 - Database Schema Design</h3>
-<p>Created database schemas and models for managing patient details, laboratory tests and other application data.</p>
+<p>
+On the seventeenth day, I worked on understanding database
+schema design for the Laboratory Management System. I studied
+how different types of information need to be organized
+into suitable database models. I explored the creation of
+Mongoose schemas and models for storing patient details,
+laboratory test information and related application records.
+I also learned about defining fields, data types and basic
+validation rules in database schemas. I considered how
+different records could be associated with one another
+to maintain organized information. This task helped me
+understand the importance of proper database structure
+and how a well-designed schema supports efficient data
+management in a full-stack application.
+</p>
 </div>
 
 <div class="day">
 <h3>Day 18 - REST API Development</h3>
-<p>Worked on creating REST APIs using Express.js for handling patient and laboratory test information.</p>
+<p>
+On the eighteenth day, I focused on creating REST APIs
+using Express.js. I learned how APIs allow the frontend
+and backend to communicate with each other. I explored
+HTTP methods such as GET, POST, PUT and DELETE and understood
+their roles in handling application data. I worked on
+understanding how backend routes receive requests, process
+the required information and return responses. I also
+studied the importance of organizing API endpoints according
+to different application modules. These APIs were planned
+for operations related to patient records and laboratory
+test information. This activity improved my understanding
+of backend routing, request handling and communication
+between different parts of a web application.
+</p>
 </div>
 
 <div class="day">
 <h3>Day 19 - CRUD Operations</h3>
-<p>Implemented and tested Create, Read, Update and Delete operations for managing laboratory records.</p>
+<p>
+On the nineteenth day, I worked on understanding and
+implementing CRUD operations in the backend. CRUD stands
+for Create, Read, Update and Delete, which are essential
+operations for managing application records. I explored
+how new patient information can be added, existing records
+can be retrieved, information can be modified and unnecessary
+records can be deleted. I studied how Express.js routes
+interact with MongoDB models to perform these operations.
+I also considered how the backend should handle invalid
+requests and database errors. This activity helped me
+understand the complete data management process and
+the practical importance of CRUD functionality in the
+Laboratory Management System.
+</p>
 </div>
 
 <div class="day">
 <h3>Day 20 - Frontend and Backend Integration</h3>
-<p>Connected the React frontend with backend APIs. Worked on sending and receiving data between frontend and backend.</p>
+<p>
+On the twentieth day, I focused on integrating the React
+frontend with the Node.js and Express.js backend. I learned
+how frontend components can communicate with backend
+APIs to send and receive application data. I explored
+the process of making HTTP requests and handling the
+responses received from the server. I worked on understanding
+how form data can be submitted to the backend and how
+stored records can be retrieved for display in the user
+interface. I also examined the importance of proper
+data formatting and error handling during communication.
+This integration activity helped me understand how
+independent frontend and backend components work together
+to form a complete full-stack application.
+</p>
 </div>
 
 <div class="day">
-<h3>Day 21 - Testing and Debugging</h3>
-<p>Tested API endpoints and database operations. Identified and fixed errors related to data handling and application functionality.</p>
+<h3>Day 21 - Backend Testing and Debugging</h3>
+<p>
+On the twenty-first day, I concentrated on testing and
+debugging the backend functionality. I reviewed the
+API routes and checked whether requests were being
+processed correctly. I examined database operations
+to understand whether records were being created,
+retrieved, updated and deleted as expected. I also
+learned how to identify common errors related to
+server configuration, database connections and request
+handling. I explored the use of error messages and
+testing techniques to locate problems in the application.
+After identifying issues, I worked on understanding
+possible solutions and improving the reliability
+of the backend. This activity strengthened my
+debugging and problem-solving skills.
+</p>
 </div>
 </section>
 
 <!-- WEEK 4 -->
+
 <section class="week">
 <h2>Week 4 - Electron.js Integration and Finalization</h2>
 
 <div class="day">
 <h3>Day 22 - Introduction to Electron.js</h3>
-<p>Learned about Electron.js architecture, main process, renderer process and its role in converting web applications into desktop applications.</p>
+<p>
+On the twenty-second day, I was introduced to Electron.js
+and its role in desktop application development. I learned
+how Electron allows developers to build desktop applications
+using web technologies such as HTML, CSS and JavaScript.
+I studied its basic architecture, including the main process
+and renderer process. I understood that the main process
+manages application lifecycle and desktop windows, while
+the renderer process displays the user interface. I also
+explored how Electron can be used with an existing React
+application. This session helped me understand the benefits
+of converting a web-based application into a desktop
+application and provided the foundation for integrating
+Electron.js into my project.
+</p>
 </div>
 
-<div class="day">
-<h3>Day 23 - Electron Project Setup</h3>
-<p>Configured Electron.js in the existing project. Created the main process file and configured the desktop application window.</p>
-</div>
-
-<div class="day">
-<h3>Day 24 - React and Electron Integration</h3>
-<p>Worked on integrating the React frontend with Electron.js to run the Laboratory Management System as a desktop application.</p>
-</div>
-
-<div class="day">
-<h3>Day 25 - Application Testing</h3>
-<p>Tested the desktop application and checked different modules such as patient management, test management and reports.</p>
-</div>
-
-<div class="day">
-<h3>Day 26 - Bug Fixing and Improvements</h3>
-<p>Identified and resolved minor UI and functional issues. Improved application performance and user experience.</p>
-</div>
-
-<div class="day">
-<h3>Day 27 - Final Project Review</h3>
-<p>Reviewed the complete Laboratory Management System with the project supervisor. Checked the working of integrated frontend, backend and database modules.</p>
-</div>
-
-<div class="day">
-<h3>Day 28 - Internship Completion</h3>
-<p>Completed the assigned internship tasks, documented the work performed and reviewed the technical knowledge gained during the four-week internship.</p>
-</div>
-</section>
-
-<!-- LEARNINGS -->
-<section class="learning">
-<h2>Skills and Knowledge Gained</h2>
-<ul>
-<li>Understanding of the MERN Stack architecture.</li>
-<li>Frontend development using React.js.</li>
-<li>Backend development using Node.js and Express.js.</li>
-<li>Database management using MongoDB.</li>
-<li>Creating and integrating REST APIs.</li>
-<li>Understanding CRUD operations.</li>
-<li>Desktop application development using Electron.js.</li>
-<li>Debugging, testing and problem-solving skills.</li>
-<li>Understanding real-world software development workflow.</li>
-</ul>
-</section>
-
-<footer>
-<p>Internship Daily Diary | Laboratory Management System</p>
-<p>Four Weeks of Learning and Development</p>
-</footer>
-
-</div>
-
-</body>
-</html>
+<div clas
